@@ -10,6 +10,26 @@ This model brings together computer vision and natural language processing to bu
 ---
 
 ## ▶️ How to Run This Project
+Dataset link:
+https://drive.google.com/uc?id=1hol42ulZPEgUlUbNoVP6hUlJT8Kpcyvb
+
+### 📥 Download the Dataset
+This project uses a dataset hosted on Google Drive.  
+To download automatically, the notebook includes a gdowm downloader.
+
+```python
+import gdown
+
+url = "https://drive.google.com/uc?id=1hol42ulZPEgUIUbNoVP6hUlJT8Kpcyvb"
+
+print("Downloading dataset...")
+gdown.download(url, "data.zip", quiet=False)
+
+print("Extracting dataset...")
+!unzip -q data.zip -d data
+
+print("Dataset ready!")
+```
 
 ### **1. Clone the repository**
 ```bash
