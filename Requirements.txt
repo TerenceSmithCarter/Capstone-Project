@@ -1,0 +1,18 @@
+tensorflow==2.15.0
+keras==2.15.0
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.8.3
+scikit-learn==1.4.2
+opencv-python==4.9.0.80
+
+# Hugging Face / NLP components
+transformers==4.39.3
+tokenizers==0.15.2
+
+# Utility packages
+gdowm==1.0.5
+tqdm==4.66.2
+
+# Needed for loading images
+Pillow==10.2.0
